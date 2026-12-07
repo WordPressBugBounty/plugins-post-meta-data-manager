@@ -6,8 +6,8 @@ Plugin Name:  Post Meta Data Manager
 Plugin URI: http://www.wpexpertplugins.com/
 Tags: custom post meta editor, meta fields editor, meta, post meta, inspector, custom fields, debug, tools
 Requires at least: 3.0
-Tested up to: 6.8
-Stable tag: 1.5.0
+Tested up to: 7.1
+Stable tag: 1.5.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 WC tested up to: 4.8.0
@@ -60,6 +60,9 @@ Installing the plugin is a breeze:
 3. Effortless multi-field value editing.
 
 == Changelog ==
+
+= 1.5.1 - 2026-12-07 =
+* Security fix.
 
 = 1.4.5 - 2026-04-04 =
 * Added Bulk Delete Functionality for post metas.
